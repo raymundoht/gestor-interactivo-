@@ -1,0 +1,46 @@
+/* ============================================
+   App — Layout & Composition Styles
+   ============================================ */
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ── Main Content ───────────────────────────── */
+.main-content {
+  flex-grow: 1;
+  max-width: 80rem;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  position: relative;
+}
+
+/* ── Lab Layout (Two-Column Grid) ───────────── */
+.lab-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  position: relative;
+  z-index: 10;
+}
+
+@media (min-width: 1024px) {
+  .lab-layout {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.lab-layout__left {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.lab-layout__right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}

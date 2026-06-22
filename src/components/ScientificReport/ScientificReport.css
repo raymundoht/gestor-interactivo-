@@ -1,0 +1,292 @@
+/* ============================================
+   ScientificReport — Academic Paper Styles
+   ============================================ */
+
+.report-wrapper {
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+.report {
+  background: var(--surface-card);
+  border: 1px solid var(--ll-100);
+  border-radius: var(--radius-hush);
+  padding: 2.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  color: var(--n-800);
+  position: relative;
+  overflow: hidden;
+}
+
+.report__corner-accent {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 6rem;
+  height: 6rem;
+  background: linear-gradient(to bottom right, rgba(236, 252, 203, 0.4), transparent);
+  border-radius: 0 0 0 100%;
+}
+
+/* ── Cover ──────────────────────────────────── */
+.report__cover {
+  text-align: center;
+  border-bottom: 1px solid rgba(236, 252, 203, 0.5);
+  padding-bottom: 3rem;
+}
+
+.report__eyebrow {
+  font-size: 0.625rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4em;
+  color: var(--ll-600);
+}
+
+.report__main-title {
+  font-size: 2.25rem;
+  color: var(--n-900);
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.report__meta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  max-width: 32rem;
+  margin: 2rem auto 0;
+  font-size: 0.75rem;
+  color: var(--n-500);
+  font-family: var(--font-sans);
+  padding-top: 2rem;
+  border-top: 1px solid rgba(236, 252, 203, 0.5);
+}
+
+@media (min-width: 640px) {
+  .report__meta {
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+  }
+}
+
+.report__meta-label {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+@media (min-width: 640px) {
+  .report__meta-label {
+    text-align: right;
+  }
+}
+
+.report__meta-value {
+  font-weight: 600;
+  color: var(--n-800);
+}
+
+/* ── Section ────────────────────────────────── */
+.report__section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.report__heading {
+  font-size: 1.5rem;
+  color: var(--n-900);
+  border-bottom: 1px solid rgba(236, 252, 203, 0.5);
+  padding-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.report__heading-num {
+  color: var(--ll-500);
+}
+
+.report__text {
+  font-size: 0.75rem;
+  line-height: 1.7;
+  color: var(--n-600);
+  text-align: justify;
+}
+
+/* ── Callout ────────────────────────────────── */
+.report__callout {
+  background: var(--ll-50);
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(236, 252, 203, 0.5);
+  margin: 0.5rem 0;
+}
+
+.report__callout-title {
+  font-size: 0.625rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: var(--ll-700);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.report__list {
+  list-style: disc;
+  padding-left: 1.25rem;
+  font-size: 0.75rem;
+  color: var(--n-600);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* ── Table ──────────────────────────────────── */
+.report__table-wrap {
+  overflow-x: auto;
+  margin: 0.5rem 0;
+}
+
+.report__table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+}
+
+.report__table thead tr {
+  border-bottom: 1px solid var(--ll-100);
+  background: rgba(247, 254, 231, 0.5);
+  color: var(--n-700);
+}
+
+.report__table th {
+  padding: 1rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.625rem;
+}
+
+.report__table tbody tr {
+  border-bottom: 1px solid rgba(236, 252, 203, 0.4);
+}
+
+.report__table td {
+  padding: 1rem;
+  color: var(--n-600);
+}
+
+.report__table-aspect {
+  font-weight: 600;
+  color: var(--n-800);
+}
+
+.report__table-highlight {
+  color: var(--ll-600);
+  font-weight: 600;
+}
+
+.report__table code {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--n-800);
+}
+
+/* ── Duo Cards ──────────────────────────────── */
+.report__duo-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+@media (min-width: 768px) {
+  .report__duo-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.report__duo-card {
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+}
+
+.report__duo-card--dark {
+  background: var(--n-900);
+  color: #ffffff;
+  border: 1px solid var(--n-800);
+}
+
+.report__duo-card--light {
+  background: #f7fef0;
+  border: 1px solid var(--ll-100);
+}
+
+.report__duo-card-title {
+  font-size: 0.75rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.report__duo-card-title--lime {
+  color: var(--ll-300);
+}
+
+.report__duo-card-title--dark {
+  color: var(--ll-700);
+}
+
+.report__duo-card-text {
+  font-size: 0.6875rem;
+  color: var(--n-400);
+  line-height: 1.6;
+}
+
+.report__duo-card-text--muted {
+  color: var(--n-500);
+}
+
+/* ── Behavior List ──────────────────────────── */
+.report__behavior-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.report__behavior-item {
+  padding: 1rem;
+  background: #f7fef0;
+  border-radius: var(--radius-lg);
+  border-left: 4px solid var(--ll-400);
+  color: var(--n-700);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.report__code {
+  color: var(--ll-600);
+  font-weight: 700;
+}
+
+/* ── References ─────────────────────────────── */
+.report__refs {
+  font-size: 0.625rem;
+  color: var(--n-500);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}

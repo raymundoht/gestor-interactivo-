@@ -1,0 +1,15 @@
+/* ── Chrome Blob ──────────────────────────────── */
+.chrome-blob-wrapper {
+  position: absolute;
+  top: 5rem;
+  right: 2.5rem;
+  pointer-events: none;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+@media (min-width: 1024px) {
+  .chrome-blob-wrapper {
+    opacity: 1;
+  }
+}

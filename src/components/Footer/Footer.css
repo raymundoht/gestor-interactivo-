@@ -1,0 +1,39 @@
+/* ── Footer ───────────────────────────────────── */
+.footer {
+  border-top: 1px solid rgba(236, 252, 203, 0.4);
+  background: rgba(244, 251, 240, 0.4);
+  padding: 2.5rem 0;
+  margin-top: 4rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--n-500);
+}
+
+.footer__inner {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.footer__logo {
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
+  color: var(--ll-500);
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.footer__tagline {
+  margin-top: 0.5rem;
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--n-400);
+}
+
+.footer__copyright {
+  margin-top: 0.25rem;
+  font-size: 0.5625rem;
+  color: var(--n-400);
+}
