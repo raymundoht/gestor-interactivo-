@@ -4,13 +4,16 @@
   "version": "1.0.0",
   "description": "HUSH Labs — Laboratorio interactivo de eventos sintéticos de React. Prototipo académico que demuestra el manejo de eventos del DOM, validación client-side y la arquitectura event-driven en SPAs.",
   "type": "module",
-  "author": "Computer Science Division Candidate",
+  "author": "Raymundo Herrera",
   "license": "MIT",
+  "homepage": "https://raymundoht.github.io/gestor-interactivo-/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^19.2.6",
@@ -24,6 +27,7 @@
     "eslint": "^10.3.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
+    "gh-pages": "^6.3.0",
     "globals": "^17.6.0",
     "vite": "^8.0.12"
   }
